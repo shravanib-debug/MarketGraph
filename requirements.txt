@@ -1,0 +1,4 @@
+requests
+trafilatura
+python-dotenv
+openai
